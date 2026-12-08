@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'naoborot:' + self.registration.scope + ':';
-const CACHE = CACHE_PREFIX + '59db8c6398f8';
-const FILES = ["./OFL-Onest.txt","./assets/index-BO4Ypn3K.js","./assets/index-DItAgxpr.css","./assets/onest-cyrillic-ext-wght-normal-DOFToQv1.woff2","./assets/onest-cyrillic-wght-normal-DayYxulF.woff2","./assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2","./assets/onest-latin-wght-normal-Dun_Rd-l.woff2","./assets/onest-math-wght-normal-Bl4ZGkZl.woff2","./assets/onest-symbols-wght-normal-DxQzqQfC.woff2","./assets/onest-vietnamese-wght-normal-BBxOatbv.woff2","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest","./pcm-capture.js"];
+const CACHE = CACHE_PREFIX + 'de8f2f2f8be9';
+const FILES = ["./OFL-Onest.txt","./assets/index-DQAqubo_.css","./assets/index-RKMu9ShJ.js","./assets/onest-cyrillic-ext-wght-normal-DOFToQv1.woff2","./assets/onest-cyrillic-wght-normal-DayYxulF.woff2","./assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2","./assets/onest-latin-wght-normal-Dun_Rd-l.woff2","./assets/onest-math-wght-normal-Bl4ZGkZl.woff2","./assets/onest-symbols-wght-normal-DxQzqQfC.woff2","./assets/onest-vietnamese-wght-normal-BBxOatbv.woff2","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest","./pcm-capture.js"];
 const SCOPE = new URL(self.registration.scope);
 const ENTRY = new URL('./index.html', SCOPE).href;
 const ASSETS = new Set(FILES.map(file => new URL(file, SCOPE).href));
